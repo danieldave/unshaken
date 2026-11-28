@@ -13,6 +13,6 @@
     "test": "node scripts/test-api.mjs && node scripts/check-listings.mjs && node scripts/secret-scan.mjs"
   },
   "dependencies": {
-    "web-push": "3.6.7"
+    "web-push": "4.0.0"
   }
 }
