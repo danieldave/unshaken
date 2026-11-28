@@ -9,7 +9,8 @@
   },
   "scripts": {
     "check": "node scripts/check-listings.mjs",
-    "dev": "vercel dev"
+    "dev": "vercel dev",
+    "test": "node scripts/test-api.mjs && node scripts/check-listings.mjs && node scripts/secret-scan.mjs"
   },
   "dependencies": {
     "web-push": "3.6.7"
